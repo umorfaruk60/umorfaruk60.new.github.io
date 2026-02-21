@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Umor FARUK | Amazing Personal Site</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background: linear-gradient(-45deg,#000428,#004e92,#000000,#1f1c2c);
+background-size:400% 400%;
+animation: gradient 10s ease infinite;
+color:white;
+text-align:center;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+padding:80px 20px;
+}
+
+.logo{
+font-size:70px;
+font-weight:600;
+color:#00f2ff;
+text-shadow:0 0 20px #00f2ff;
+}
+
+.tagline{
+margin-top:10px;
+font-size:18px;
+opacity:0.8;
+}
+
+.card{
+background: rgba(255,255,255,0.1);
+backdrop-filter: blur(15px);
+margin:25px auto;
+padding:30px;
+border-radius:20px;
+width:90%;
+max-width:650px;
+transition:0.4s;
+}
+
+.card:hover{
+transform: translateY(-10px);
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+margin:10px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+.fb{
+background:#1877f2;
+color:white;
+box-shadow:0 0 15px #1877f2;
+}
+
+.wa{
+background:#25D366;
+color:white;
+box-shadow:0 0 15px #25D366;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.toggle{
+position:fixed;
+top:20px;
+right:20px;
+cursor:pointer;
+background:white;
+color:black;
+padding:8px 15px;
+border-radius:20px;
+font-size:14px;
+}
+
+.light-mode{
+background:white;
+color:black;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleMode()">🌙 Mode</div>
+
+<header>
+<div class="logo">UF</div>
+<h1>Umor FARUK</h1>
+<p class="tagline">Alhamdulillah for everything ✨</p>
+</header>
+
+<div class="card">
+<h2>About Me</h2>
+<p>I am passionate about creativity and technology.  
+This is my digital home where I share my journey.</p>
+</div>
+
+<div class="card">
+<h2>My Timeline</h2>
+<p>🚀 Built my personal website.</p>
+<p>🔥 Always learning something new.</p>
+</div>
+
+<div class="card">
+<h2>Contact Me</h2>
+<a href="https://www.facebook.com/share/1CCrUP1rFn/" target="_blank">
+<button class="fb">Facebook</button>
+</a>
+<a href="https://wa.me/8801795004898" target="_blank">
+<button class="wa">WhatsApp</button>
+</a>
+</div>
+
+<footer>
+© 2026 Umor FARUK | All Rights Reserved
+</footer>
+
+<script>
+function toggleMode(){
+document.body.classList.toggle("light-mode");
+}
+</script>
+
+</body>
+  </html>
